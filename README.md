@@ -75,6 +75,16 @@ Computer Science & Engineering Student
 - GitHub: [@sumitfursule](https://github.com/sumitfursule)
 - Project: [CivicCare](https://sumitfursule.github.io/Civic-Care/)
 
+## 👥 Team Members
+
+- Sumit Fursule
+
+- Aasawari
+
+- Bhumi
+
+- Sanskruti
+
 ---
 
 ⭐ If you like this project, consider giving it a star!
