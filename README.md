@@ -66,7 +66,7 @@ Contributions, suggestions, and feedback are always welcome!
 
 If you have ideas to improve CivicCare, feel free to fork this repository and submit a pull request.
 
-## 👨‍💻 Author
+## 👨‍💻 Connect
 
 **Sumit Fursule**
 
